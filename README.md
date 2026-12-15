@@ -56,3 +56,10 @@ Explore three free WebElements templates with Hungarian and English demo content
 **BOHÉM — From Silence to Storm** is a free Hungarian-language HTML template for a fictional musical theatre, presented in three acts. Play the piano keys in the opening act, scroll into a gallery that breaks its orderly composition, then reach the encore. Try it with sound on.
 
 [Live demo](https://webelements.hu/demos/151/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=151)
+
+
+## Featured template: TÉRVILÁG
+
+**TÉRVILÁG** is a free Hungarian-language HTML template built around the feeling of entering an exhibition. Start with the moonlit opening, then scroll through the gallery: the viewpoint moves past the photographs as though you were walking inside the space. The effect uses Canvas 2D and CSS 3D transforms rather than WebGL.
+
+[Live demo](https://webelements.hu/demos/183/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=183)
