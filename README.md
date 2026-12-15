@@ -60,6 +60,6 @@ Explore three free WebElements templates with Hungarian and English demo content
 
 ## Featured template: TÉRVILÁG
 
-**TÉRVILÁG** is a free Hungarian-language HTML template built around the feeling of entering an exhibition. Start with the moonlit opening, then scroll through the gallery: the viewpoint moves past the photographs as though you were walking inside the space. The effect uses Canvas 2D and CSS 3D transforms rather than WebGL.
+**TÉRVILÁG** is a free Hungarian-language HTML template built around the feeling of entering an exhibition. Open with the animated “A tér” composition. Further down, the moon rises over moving water before you reach the scroll-driven gallery, where the viewpoint moves past the photographs as though you were walking inside the exhibition. The effect uses Canvas 2D and CSS 3D transforms rather than WebGL.
 
 [Live demo](https://webelements.hu/demos/183/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=183)
