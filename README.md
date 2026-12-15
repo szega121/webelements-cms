@@ -1,0 +1,40 @@
+# WebElements CMS
+
+A free, self-hosted content management system with a **Hungarian-language admin interface**. It lets you maintain a website built with a WebElements HTML template without editing code for everyday content changes.
+
+**[Try the live admin demo](https://webelements.hu/admin-demo/admin/)** — no registration or installation required. Click **Demó indítása** (Start demo). Each session lasts 45 minutes, and your changes stay in your own temporary demo session. No real orders or emails are sent. Please use fictional information.
+
+## What you can do
+
+- **Manage pages and menus.** Edit headings, text, and images section by section, and manage pages and navigation from the admin panel.
+- **Install and switch templates.** Upload a compatible WebElements HTML template ZIP, preview it, and activate it when ready. Changes saved for an installed template are kept when you switch away from it.
+- **Edit shared areas once.** The current downloadable CMS lets you edit shared headers and footers in one place without hunting for repeated fields on each page.
+- **Add features as needed.** Install only the modules your site needs. The CMS and modules are free.
+
+In the demo, start by changing a heading or replacing an image, then open the demo site to see the result. You can also explore the page editor, blog, and sample shop. The demo is a separate, older build; the downloadable CMS and module versions are listed on the [CMS page](https://webelements.hu/cms/).
+
+## Screenshots from the live demo
+
+![The WebElements template manager showing VELORA as the active template](./WebElements-demo-sablonok.jpg)
+
+![The page editor showing editable text fields in VELORA's About section](./WebElements-demo-szerkeszto.jpg)
+
+## Downloadable modules
+
+| Module | What it adds |
+| --- | --- |
+| Blog | Posts, categories, and cover images. |
+| Email / SMTP | Configuration and testing for email sent through your SMTP provider. |
+| Newsletter | Subscriber management and newsletter creation and sending. Requires the Email / SMTP module. |
+| Online shop | Products, pricing, stock, a cart, and order management. Requires SQLite support. |
+| Bookings | Available time slots and incoming booking management. |
+| Quote requests | Online quote request forms and an admin view for submissions. |
+| User accounts | Registration, sign-in, and account management. When used with the shop, customers can see their orders. |
+
+## Run your own site
+
+1. Download the base package and follow the Hungarian setup guide on the [CMS and modules page](https://webelements.hu/cms/).
+2. Install the CMS on a web host with PHP 8.4. The base system does not require setting up MySQL or MariaDB.
+3. Pick a [WebElements HTML template](https://webelements.hu/sablonok/), add your content, and install the modules you need. The separate WordPress themes in the catalogue are for WordPress, not for this CMS.
+
+The software, modules, and WebElements templates are free. Hosting and domain names may cost extra. If you need help, [contact us on the WebElements website](https://webelements.hu/kapcsolat/).
