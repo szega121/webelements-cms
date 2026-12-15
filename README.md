@@ -38,3 +38,14 @@ In the demo, start by changing a heading or replacing an image, then open the de
 3. Pick a [WebElements HTML template](https://webelements.hu/sablonok/), add your content, and install the modules you need. The separate WordPress themes in the catalogue are for WordPress, not for this CMS.
 
 The software, modules, and WebElements templates are free. Hosting and domain names may cost extra. If you need help, [contact us on the WebElements website](https://webelements.hu/kapcsolat/).
+
+
+## Bilingual HTML template showcase
+
+Explore three free WebElements templates with Hungarian and English demo content. These are standalone HTML showcases, separate from the Hungarian-language CMS admin demo.
+
+| Template | What to try | Live demo and download |
+| --- | --- | --- |
+| **LINEA** · Digital consultancy | Choose **EN**, then scroll to **Our goals** to see a building drawn in animated linework. | [Live demo](https://webelements.hu/demos/181/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=181) |
+| **KŐLIGET** · Residential development | Use **HU / EN** to explore the park, floor plans, and the five project milestones. | [Live demo](https://webelements.hu/demos/182/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=182) |
+| **FLORÉA** · Florist and floral studio | Compare the four seasonal collections and see how a bouquet comes together, from selection to handover. | [Hungarian demo](https://webelements.hu/demos/187/) · [English demo](https://webelements.hu/demos/187/index-en.html) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=187) |
