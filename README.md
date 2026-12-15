@@ -49,3 +49,10 @@ Explore three free WebElements templates with Hungarian and English demo content
 | **LINEA** · Digital consultancy | Choose **EN**, then scroll to **Our goals** to see a building drawn in animated linework. | [Live demo](https://webelements.hu/demos/181/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=181) |
 | **KŐLIGET** · Residential development | Use **HU / EN** to explore the park, floor plans, and the five project milestones. | [Live demo](https://webelements.hu/demos/182/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=182) |
 | **FLORÉA** · Florist and floral studio | Compare the four seasonal collections and see how a bouquet comes together, from selection to handover. | [Hungarian demo](https://webelements.hu/demos/187/) · [English demo](https://webelements.hu/demos/187/index-en.html) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=187) |
+
+
+## Featured template: BOHÉM
+
+**BOHÉM — From Silence to Storm** is a free Hungarian-language HTML template for a fictional musical theatre, presented in three acts. Play the piano keys in the opening act, scroll into a gallery that breaks its orderly composition, then reach the encore. Try it with sound on.
+
+[Live demo](https://webelements.hu/demos/151/) · [Template details and download](https://webelements.hu/sablonok/reszletek.php?id=151)
